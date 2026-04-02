@@ -1,0 +1,39 @@
+.container {
+  background-color: black;
+  width: 25%;
+  margin: 100px auto 0;
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+  top: 30px;
+}
+
+header {
+  color: gray;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+}
+h3 {
+  color: white;
+  font-size: 1.57rem;
+}
+p {
+  color: gray;
+  font-size: 1.2rem;
+  max-width: 60ch;
+}
+
+button {
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  padding: 10px;
+  border: 3px solid #000000;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+span {
+  color: white;
+  font-weight: 600;
+}
